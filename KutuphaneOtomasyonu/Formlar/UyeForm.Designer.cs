@@ -163,7 +163,7 @@ namespace KutuphaneOtomasyonu.Formlar
             //
             // txtAra
             //
-            this.txtAra.Location = new System.Drawing.Point(520, 15);
+            this.txtAra.Location = new System.Drawing.Point(535, 15);
             this.txtAra.Name = "txtAra";
             this.txtAra.Size = new System.Drawing.Size(250, 23);
             this.txtAra.TabIndex = 1;

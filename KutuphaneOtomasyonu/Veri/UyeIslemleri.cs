@@ -73,7 +73,7 @@ namespace KutuphaneOtomasyonu.Veri
             komut.CommandText = @"SELECT Id, Ad, Soyad, Telefon, Eposta, KayitTarihi FROM Uyeler
                                   WHERE KUCUK(Ad || ' ' || Soyad) LIKE @a
                                      OR KUCUK(Telefon) LIKE @a OR KUCUK(Eposta) LIKE @a
-                                  ORDER BY Ad, Soyad";
+                                  ORDER BY Ad COLLATE TURKCE, Soyad COLLATE TURKCE";
             komut.Parameters.AddWithValue("@a", "%" + aranan.Trim().ToLower(new System.Globalization.CultureInfo("tr-TR")) + "%");
 
             var liste = new List<Uye>();

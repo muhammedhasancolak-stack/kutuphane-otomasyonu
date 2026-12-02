@@ -91,7 +91,7 @@ namespace KutuphaneOtomasyonu.Veri
                                  JOIN Kitaplar k ON k.Id = o.KitapId
                                  WHERE o.OduncTarihi BETWEEN @bas AND @bit
                                  GROUP BY k.Id, k.Ad, k.Yazar
-                                 ORDER BY COUNT(o.Id) DESC, k.Ad
+                                 ORDER BY COUNT(o.Id) DESC, k.Ad COLLATE TURKCE
                                  LIMIT @adet";
 
             using var baglanti = _vt.BaglantiAc();

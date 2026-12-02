@@ -44,6 +44,10 @@ namespace KutuphaneOtomasyonu.Veri
             // (SQLite'ın LIKE'ı Ç, Ş, İ gibi harflerde büyük/küçük harf ayrımı yapar.)
             baglanti.CreateFunction("KUCUK", (string metin) => metin?.ToLower(TurkceKultur));
 
+            // ORDER BY ... COLLATE TURKCE ile Türk alfabesine göre sıralama (Ç, İ, Ö, Ş, Ü doğru yerde olur).
+            baglanti.CreateCollation("TURKCE", (a, b) =>
+                string.Compare(a, b, TurkceKultur, System.Globalization.CompareOptions.IgnoreCase));
+
             return baglanti;
         }
 

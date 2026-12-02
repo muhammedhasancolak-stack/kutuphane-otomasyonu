@@ -75,7 +75,7 @@ namespace KutuphaneOtomasyonu.Veri
             komut.CommandText = @"SELECT Id, Ad, Yazar, Yayinevi, Isbn, BasimYili, Stok FROM Kitaplar
                                   WHERE KUCUK(Ad) LIKE @a OR KUCUK(Yazar) LIKE @a
                                      OR KUCUK(Yayinevi) LIKE @a OR KUCUK(Isbn) LIKE @a
-                                  ORDER BY Ad";
+                                  ORDER BY Ad COLLATE TURKCE";
             komut.Parameters.AddWithValue("@a", "%" + aranan.Trim().ToLower(new System.Globalization.CultureInfo("tr-TR")) + "%");
             return Oku(komut);
         }
@@ -85,7 +85,7 @@ namespace KutuphaneOtomasyonu.Veri
         {
             using var baglanti = _vt.BaglantiAc();
             using var komut = baglanti.CreateCommand();
-            komut.CommandText = "SELECT Id, Ad, Yazar, Yayinevi, Isbn, BasimYili, Stok FROM Kitaplar WHERE Stok > 0 ORDER BY Ad";
+            komut.CommandText = "SELECT Id, Ad, Yazar, Yayinevi, Isbn, BasimYili, Stok FROM Kitaplar WHERE Stok > 0 ORDER BY Ad COLLATE TURKCE";
             return Oku(komut);
         }
 
