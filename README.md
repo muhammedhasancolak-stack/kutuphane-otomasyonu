@@ -22,6 +22,41 @@ C# ve Windows Forms ile geliştirilmiş, SQLite veritabanı kullanan bir kütüp
 - Ödünçte olan kitap ve elinde kitap bulunan üye silinemez
 - Türkçe karakterlerde büyük/küçük harfe duyarsız arama
 
+### Ekran Görüntüleri
+> Görsellerdeki kitap, üye ve ödünç kayıtları örnek verilerdir.
+
+**Ana Menü**
+
+![Ana Menü](screenshots/01-ana-menu.png)
+
+**Kitap İşlemleri**
+
+![Kitap İşlemleri](screenshots/02-kitap-islemleri.png)
+
+**Kitap Arama** ("orwell" araması)
+
+![Kitap Arama](screenshots/03-kitap-arama.png)
+
+**Üye İşlemleri**
+
+![Üye İşlemleri](screenshots/04-uye-islemleri.png)
+
+**Ödünç İşlemleri**
+
+![Ödünç İşlemleri](screenshots/05-odunc-islemleri.png)
+
+**Ödünç Verme**
+
+![Ödünç Verme](screenshots/06-odunc-verildi.png)
+
+**Raporlar** (filtreli ödünç listesi ve en çok ödünç alınan kitaplar)
+
+![Raporlar](screenshots/07-raporlar.png)
+
+**Rapor: Gecikmiş Kitaplar**
+
+![Gecikmiş Kitaplar](screenshots/08-rapor-gecikmis.png)
+
 ### Kullanılan Teknolojiler
 - C#
 - Windows Forms
@@ -101,6 +136,41 @@ A library automation application built with C# and Windows Forms, using an SQLit
   - Most borrowed books list
 - Books currently on loan and members with unreturned books cannot be deleted
 - Case-insensitive search that handles Turkish characters
+
+### Screenshots
+> The book, member and loan records in the screenshots are sample data.
+
+**Main Menu**
+
+![Main Menu](screenshots/01-ana-menu.png)
+
+**Book Management**
+
+![Book Management](screenshots/02-kitap-islemleri.png)
+
+**Book Search** (searching "orwell")
+
+![Book Search](screenshots/03-kitap-arama.png)
+
+**Member Management**
+
+![Member Management](screenshots/04-uye-islemleri.png)
+
+**Loan Management**
+
+![Loan Management](screenshots/05-odunc-islemleri.png)
+
+**Lending a Book**
+
+![Lending a Book](screenshots/06-odunc-verildi.png)
+
+**Reports** (filtered loan list and most borrowed books)
+
+![Reports](screenshots/07-raporlar.png)
+
+**Report: Overdue Books**
+
+![Overdue Books](screenshots/08-rapor-gecikmis.png)
 
 ### Technologies
 - C#
